@@ -49,6 +49,11 @@
     color: #ffffff;
   }
 
+  /* El wordmark del logo Meta también se aclara en oscuro */
+  .meta-footer .meta-text {
+    fill: #e4e6eb;
+  }
+
   .forgot {
     color: #4599ff;
   }
@@ -317,10 +322,10 @@ body {
   margin-top: 28px;
 }
 
-.meta-word {
-  font-size: 20px;
-  font-weight: 600;
-  color: var(--text-main);
+/* El wordmark "Meta" es parte del SVG oficial (trazo vectorial).
+   Su color vive en la clase .meta-text para poder aclararlo en oscuro. */
+.meta-footer .meta-text {
+  fill: #192830;
 }
 
 /* ================================================================
