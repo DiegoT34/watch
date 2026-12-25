@@ -176,6 +176,18 @@ createBtn.addEventListener("click", () => {
 
 /* ---------- Al cargar la página ---------- */
 
+// Placeholder oficial según el dispositivo:
+// mobile "Celular o correo electrónico", escritorio "Correo electrónico o número de teléfono"
+function ajustarPlaceholder() {
+  emailInput.placeholder =
+    window.innerWidth >= 768
+      ? "Correo electrónico o número de teléfono"
+      : "Celular o correo electrónico";
+}
+
+ajustarPlaceholder();
+window.addEventListener("resize", ajustarPlaceholder);
+
 // Recupera el último correo guardado
 const ultima = getSesiones()[0];
 if (ultima) emailInput.value = ultima.email;
