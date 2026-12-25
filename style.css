@@ -307,3 +307,108 @@ body {
 .page-footer a:hover {
   text-decoration: underline;
 }
+
+/* Logo Meta (solo mobile) */
+.meta-footer {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.meta-word {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+/* ================================================================
+   VISTA MOBILE — alineada al login oficial de m.facebook.com:
+   fondo plano sin tarjeta, logo "f" grande sin eslogan, formas
+   pill, olvido en negro negrita, crear cuenta outlined y Meta al pie.
+   ================================================================ */
+@media (max-width: 767px) {
+  body {
+    background: #ffffff;
+    align-items: flex-start;
+  }
+
+  /* Todo va suelto sobre la página: sin tarjeta ni sombra */
+  .card {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    max-width: 100%;
+  }
+
+  /* El mobile oficial no muestra título, subtítulo ni separador "o" */
+  .card-title,
+  .card-subtitle,
+  .divider {
+    display: none;
+  }
+
+  /* Logo "f" grande y solo, sin eslogan */
+  .hero {
+    padding-top: 40px;
+  }
+
+  .logo {
+    font-size: 92px;
+    margin-bottom: 52px;
+  }
+
+  .tagline {
+    display: none;
+  }
+
+  /* Campos y botón login en forma pill */
+  .input {
+    border-radius: 28px;
+    padding: 16px 22px;
+    font-size: 17px;
+  }
+
+  .btn-login {
+    border-radius: 28px;
+    padding: 15px;
+    font-size: 18px;
+  }
+
+  /* "¿Olvidaste tu contraseña?" en negro negrita */
+  .forgot {
+    color: var(--text-main);
+    font-weight: 700;
+    font-size: 17px;
+  }
+
+  /* "Crear cuenta nueva": pill outlined azul */
+  .btn-create {
+    background: transparent;
+    border: 2px solid var(--fb-blue);
+    color: var(--fb-blue);
+    border-radius: 28px;
+    padding: 13px;
+    margin-top: 56px;
+  }
+
+  .btn-create:hover {
+    background: rgba(8, 102, 255, 0.06);
+  }
+
+  /* Pie: logo Meta en lugar de "Crear una página" */
+  .page-footer {
+    display: none;
+  }
+
+  .meta-footer {
+    display: flex;
+  }
+}
+
+@media (max-width: 767px) and (prefers-color-scheme: dark) {
+  body {
+    background: #18191a;
+  }
+}
